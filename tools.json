@@ -45,7 +45,7 @@
     "name": "PAN TO MASK UID CHECK",
     "url": "https://6g-super-fast.github.io/PAN-TO-UID-MASKED/",
     "icon": "https://cdn.thelivemirror.com/wp-content/uploads/2021/07/02.jpg",
-    "hidden": false
+    "hidden": true
   },
   {
     "name": "PAN TO DETAILS",
